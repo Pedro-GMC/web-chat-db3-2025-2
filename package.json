@@ -1,0 +1,25 @@
+{
+  "name": "web-chat",
+  "version": "1.0.0",
+  "description": "um web-chat simples para loucuras de uso do MongoDB.",
+  "main": "index.js",
+  "scripts": {
+    "start": "nodemon index.jsd"
+  },
+  "keywords": [
+    "mongodb",
+    "bd3",
+    "chat",
+    "web"
+  ],
+  "author": "Pedro Guedes",
+  "license": "ISC",
+  "dependencies": {
+    "ejs": "^3.1.10",
+    "express": "^5.1.0",
+    "socket.io": "^4.8.1"
+  },
+  "devDependencies": {
+    "nodemon": "^3.1.10"
+  }
+}
